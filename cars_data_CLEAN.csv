@@ -1,0 +1,151 @@
+Row_ID,title,model,battery,price-range,0 - 100,Top Speed,Range*,Efficiency*,Fastcharge*,Germany_price_before_incentives,Netherlands_price_before_incentives,UK_price_after_incentives,Drive_Configuration,Tow_Hitch,Towing_capacity_in_kg,Number_of_seats
+1,Tesla,Model 3,57.5,104,6.1 sec,201 km/h,415 km,139 Wh/km,690 km/h,"€41,970","€41,990","£39,990",Rear Wheel Drive,Towbar possible,1000.0,5
+2,Tesla,Model Y,57.5,137,6.9 sec,217 km/h,350 km,164 Wh/km,580 km/h,"€45,970","€45,990","£44,990",Rear Wheel Drive,Towbar possible,1600.0,5
+3,Tesla,Model Y Long Range Dual Motor,75.0,130,5.0 sec,217 km/h,435 km,172 Wh/km,670 km/h,"€55,970","€52,990","£52,990",All Wheel Drive,Towbar possible,1600.0,5
+4,Tesla,Model 3 Long Range Dual Motor,75.0,106,4.4 sec,201 km/h,500 km,150 Wh/km,770 km/h,"€50,970","€49,990","£49,990",All Wheel Drive,Towbar possible,1000.0,5
+7,Mg,MG4 Electric 64 kWh,61.7,102,7.9 sec,160 km/h,360 km,171 Wh/km,630 km/h,"€39,990","€35,785","£29,495",Rear Wheel Drive,Towbar possible,500.0,5
+9,Tesla,Model Y Performance,75.0,152,3.8 sec,250 km/h,415 km,181 Wh/km,640 km/h,"€60,790","€58,990","£59,990",All Wheel Drive,Towbar possible,1600.0,5
+10,Bmw,i4 eDrive40,80.7,122,5.7 sec,190 km/h,515 km,157 Wh/km,800 km/h,"€59,200","€62,992","£57,890",Rear Wheel Drive,Towbar possible,1600.0,5
+11,Citroen,e-C3,44.0,90,11.0 sec,135 km/h,265 km,166 Wh/km,340 km/h,"€23,300","€24,290","* £21,000",Front Wheel Drive,Towbar possible,550.0,5
+12,Bmw,iX xDrive40,71.0,225,6.1 sec,200 km/h,360 km,197 Wh/km,480 km/h,"€77,300","€84,998","£69,905",All Wheel Drive,Towbar possible,2500.0,5
+13,Volkswagen,ID.4 Pro,77.0,114,6.7 sec,180 km/h,435 km,177 Wh/km,650 km/h,"€46,335","€49,990","£46,035",Rear Wheel Drive,Towbar possible,1000.0,5
+14,Byd,DOLPHIN 60.4 kWh,60.5,101,7.0 sec,160 km/h,340 km,178 Wh/km,340 km/h,"€32,990","€35,490","£30,195",Front Wheel Drive,Towbar possible,0.0,5
+15,Volvo,EX30 Single Motor ER,64.0,118,5.3 sec,180 km/h,360 km,178 Wh/km,600 km/h,"€41,790","€41,495","£38,545",Rear Wheel Drive,Towbar possible,1400.0,5
+16,Tesla,Model S Plaid,95.0,199,2.3 sec,282 km/h,560 km,170 Wh/km,780 km/h,"€110,970","€108,990","* £100,000",All Wheel Drive,Towbar possible,1600.0,5
+17,Tesla,Model S Dual Motor,95.0,167,3.2 sec,250 km/h,575 km,165 Wh/km,800 km/h,"€95,970","€93,990","* £85,000",All Wheel Drive,Towbar possible,1600.0,5
+18,Kia,Niro EV,64.8,111,7.8 sec,167 km/h,385 km,168 Wh/km,390 km/h,"€45,690","€39,995","£37,295",Front Wheel Drive,Towbar possible,750.0,5
+19,Hyundai,Kona Electric 65 kWh,65.4,116,7.8 sec,170 km/h,390 km,168 Wh/km,400 km/h,"€47,190","€43,995","£38,595",Front Wheel Drive,Towbar possible,750.0,5
+27,Renault,Scenic E-Tech EV87 220hp,87.0,98,7.9 sec,170 km/h,490 km,178 Wh/km,510 km/h,"€48,900","€47,970","£40,995",Front Wheel Drive,Towbar possible,1100.0,5
+28,Bmw,iX3,74.0,184,6.8 sec,180 km/h,385 km,192 Wh/km,520 km/h,"€67,300","€71,462","£64,165",Rear Wheel Drive,Towbar possible,750.0,5
+29,Bmw,iX1 xDrive30,64.7,147,5.6 sec,180 km/h,380 km,170 Wh/km,510 km/h,"€55,000","€57,850","£47,465",All Wheel Drive,Towbar possible,1200.0,5
+30,Tesla,Model Y,57.5,137,6.9 sec,217 km/h,350 km,164 Wh/km,810 km/h,"€45,970","€45,990","£44,990",Rear Wheel Drive,Towbar possible,1600.0,5
+31,Skoda,Enyaq 85,77.0,111,6.7 sec,180 km/h,450 km,171 Wh/km,670 km/h,"€48,900","€49,990","£44,540",Rear Wheel Drive,Towbar possible,1000.0,5
+33,Audi,Q6 e-tron quattro,94.9,170,5.9 sec,210 km/h,460 km,206 Wh/km,920 km/h,"€74,700","* €80,000","£68,975",All Wheel Drive,Towbar possible,2400.0,5
+35,Mg,ZS EV Long Range,68.3,105,8.4 sec,175 km/h,370 km,185 Wh/km,420 km/h,"€37,990","€40,185","£32,995",Front Wheel Drive,Towbar possible,500.0,5
+36,Toyota,bZ4X FWD,64.0,144,7.5 sec,160 km/h,340 km,188 Wh/km,510 km/h,"€47,490","€45,995","£46,110",Front Wheel Drive,Towbar possible,750.0,5
+37,Renault,5 E-Tech 52kWh 150hp,52.0,97,7.5 sec,150 km/h,330 km,158 Wh/km,420 km/h,"* €32,000","* €32,000","* £28,000",Front Wheel Drive,Towbar possible,500.0,5
+38,Bmw,i4 M50,80.7,170,3.9 sec,225 km/h,450 km,179 Wh/km,700 km/h,"€70,800","€76,786","£71,085",All Wheel Drive,Towbar possible,1600.0,5
+39,Renault,Megane E-Tech EV60 220hp,60.0,113,7.4 sec,160 km/h,380 km,158 Wh/km,530 km/h,"€46,600","€39,370","£36,995",Front Wheel Drive,Towbar possible,900.0,5
+41,Kia,EV6 Long Range 2WD,74.0,126,7.3 sec,185 km/h,410 km,180 Wh/km,1070 km/h,"€51,990","€50,995","£45,245",Rear Wheel Drive,Towbar possible,1600.0,5
+43,Volkswagen,ID.3 Pro,58.0,122,7.3 sec,160 km/h,350 km,166 Wh/km,450 km/h,"€39,995","€44,990","£37,115",Rear Wheel Drive,Towbar possible,0.0,5
+50,Hyundai,IONIQ 6 Long Range 2WD,74.0,107,7.4 sec,185 km/h,495 km,149 Wh/km,1290 km/h,"€54,000","€50,895","£47,040",Rear Wheel Drive,Towbar possible,1500.0,5
+51,Hyundai,IONIQ 5 Long Range 2WD,74.0,132,7.3 sec,185 km/h,390 km,190 Wh/km,1020 km/h,"€47,900","€52,895","£46,945",Rear Wheel Drive,Towbar possible,1600.0,5
+52,Porsche,Macan 4 Electric,95.0,174,5.2 sec,220 km/h,485 km,196 Wh/km,970 km/h,"€84,100","€88,899","£69,800",All Wheel Drive,Towbar possible,2000.0,5
+53,Bmw,i7 xDrive60,101.7,272,4.7 sec,240 km/h,510 km,199 Wh/km,760 km/h,"€139,900","€145,453","£113,970",All Wheel Drive,Towbar possible,2000.0,5
+54,Bmw,i4 eDrive35,67.0,134,6.0 sec,190 km/h,430 km,156 Wh/km,580 km/h,"€56,500","€59,362","£49,995",Rear Wheel Drive,Towbar possible,1600.0,5
+56,Volkswagen,ID.7 Pro,77.0,126,6.5 sec,180 km/h,475 km,162 Wh/km,730 km/h,"€56,995","€57,990","£55,570",Rear Wheel Drive,Towbar possible,1000.0,5
+57,Mercedes-benz,EQB 250+,70.5,136,8.9 sec,160 km/h,415 km,170 Wh/km,490 km/h,"€53,514","€54,966","£52,800",Front Wheel Drive,Towbar possible,1400.0,7
+58,Mg,MG4 Electric 51 kWh,50.8,109,7.7 sec,160 km/h,300 km,169 Wh/km,380 km/h,"€34,990","€32,285","£26,995",Rear Wheel Drive,Towbar possible,500.0,5
+59,Audi,Q4 e-tron 45,77.0,132,6.7 sec,180 km/h,420 km,183 Wh/km,630 km/h,"€52,950","€54,865","£50,745",Rear Wheel Drive,Towbar possible,1000.0,5
+61,Smart,#1 Pro+,62.0,126,6.7 sec,180 km/h,335 km,185 Wh/km,520 km/h,"€42,490","€42,935","£35,950",Rear Wheel Drive,Towbar possible,1600.0,5
+62,Audi,Q8 e-tron 55 quattro,106.0,170,5.6 sec,200 km/h,505 km,210 Wh/km,640 km/h,"€85,300","€82,985","£77,800",All Wheel Drive,Towbar possible,1800.0,5
+63,Nissan,Ariya 87kWh,87.0,117,7.6 sec,160 km/h,450 km,193 Wh/km,540 km/h,"€58,990","€47,990","£44,645",Front Wheel Drive,Towbar possible,750.0,5
+64,Ford,Mustang Mach-E ER RWD,91.0,126,7.0 sec,180 km/h,480 km,190 Wh/km,420 km/h,"€58,500","€54,400","£59,830",Rear Wheel Drive,Towbar possible,1500.0,5
+65,Bmw,iX xDrive50,105.2,213,4.6 sec,200 km/h,505 km,208 Wh/km,680 km/h,"€100,100","€105,097","£102,755",All Wheel Drive,Towbar possible,2500.0,5
+66,Volvo,EX30 Single Motor,49.0,136,5.7 sec,180 km/h,275 km,178 Wh/km,420 km/h,"€36,590","€36,795","£33,795",Rear Wheel Drive,Towbar possible,1000.0,5
+67,Bmw,iX1 eDrive20,64.7,127,8.3 sec,170 km/h,390 km,166 Wh/km,520 km/h,"€47,900","€48,316","£45,465",Front Wheel Drive,Towbar possible,750.0,5
+68,Hyundai,IONIQ 6 Long Range AWD,74.0,135,5.1 sec,185 km/h,440 km,168 Wh/km,1150 km/h,"€61,100","€59,395","£50,540",All Wheel Drive,Towbar possible,1500.0,5
+69,Kia,EV6 GT,74.0,198,3.5 sec,260 km/h,360 km,206 Wh/km,940 km/h,"€72,990","€69,295","£62,645",All Wheel Drive,Towbar possible,1800.0,5
+70,Opel,Astra Electric,50.8,131,9.2 sec,170 km/h,320 km,159 Wh/km,510 km/h,"€41,990","€39,999","£37,795",Front Wheel Drive,Towbar possible,0.0,5
+72,Peugeot,e-3008 98 kWh Long Range,98.0,111,8.9 sec,170 km/h,510 km,192 Wh/km,660 km/h,"* €55,000","* €55,000","* £52,000",Front Wheel Drive,Towbar possible,1200.0,5
+74,Polestar,2 Long Range Single Motor,79.0,112,6.2 sec,205 km/h,470 km,168 Wh/km,700 km/h,"€49,975","€51,200","£48,950",Rear Wheel Drive,Towbar possible,1500.0,5
+75,Peugeot,e-3008 73 kWh,73.0,129,8.7 sec,170 km/h,385 km,190 Wh/km,440 km/h,"€48,650","€48,190","£45,850",Front Wheel Drive,Towbar possible,1250.0,5
+76,Volkswagen,ID. Buzz Pro,77.0,192,10.2 sec,145 km/h,345 km,223 Wh/km,480 km/h,"€64,581","€66,160","£58,915",Rear Wheel Drive,Towbar possible,1000.0,5
+77,Hyundai,IONIQ 5 Long Range AWD,74.0,154,5.1 sec,185 km/h,385 km,192 Wh/km,1010 km/h,"€59,200","€60,995","£50,445",All Wheel Drive,Towbar possible,1600.0,5
+79,Hyundai,IONIQ 5 Standard Range 2WD,54.0,162,8.5 sec,185 km/h,295 km,183 Wh/km,720 km/h,"€43,900","€49,295","£43,445",Rear Wheel Drive,Towbar possible,750.0,5
+81,Bmw,i5 eDrive40 Sedan,81.2,165,6.0 sec,193 km/h,470 km,173 Wh/km,750 km/h,"€70,200","€77,572","£74,105",Rear Wheel Drive,Towbar possible,1500.0,5
+83,Ford,Explorer Extended Range RWD,77.0,115,6.4 sec,180 km/h,430 km,179 Wh/km,640 km/h,"€49,500","€45,950","£45,875",Rear Wheel Drive,Towbar possible,1000.0,5
+84,Kia,EV6 Long Range AWD,74.0,146,5.2 sec,185 km/h,400 km,185 Wh/km,1050 km/h,"€55,980","€59,995","£51,745",All Wheel Drive,Towbar possible,1600.0,5
+87,Volvo,EX30 Twin Motor Performance,64.0,145,3.6 sec,180 km/h,335 km,191 Wh/km,560 km/h,"€48,490","€49,995","£40,995",All Wheel Drive,Towbar possible,1600.0,5
+88,Mini,Countryman E,64.7,117,8.6 sec,170 km/h,385 km,168 Wh/km,520 km/h,"€43,500","€43,490","£42,080",Front Wheel Drive,Towbar possible,750.0,5
+91,Tesla,Model X Dual Motor,95.0,226,3.9 sec,250 km/h,475 km,200 Wh/km,660 km/h,"€100,970","€100,993","* £105,000",All Wheel Drive,Towbar possible,2250.0,7
+93,Mg,MG4 Electric 77 kWh,74.4,101,6.5 sec,180 km/h,425 km,175 Wh/km,430 km/h,"€45,990","€41,285","£36,495",Rear Wheel Drive,Towbar possible,500.0,5
+95,Mg,MG5 Electric Long Range,57.4,112,7.7 sec,185 km/h,335 km,171 Wh/km,330 km/h,"€38,490","€38,885","£30,995",Front Wheel Drive,Towbar possible,500.0,5
+96,Kia,EV9 99.8 kWh AWD GT-Line,96.0,193,5.3 sec,200 km/h,425 km,226 Wh/km,810 km/h,"€82,380","€78,895","£73,245",All Wheel Drive,Towbar possible,2500.0,7
+100,Smart,#1 Brabus,62.0,152,3.9 sec,180 km/h,325 km,191 Wh/km,500 km/h,"€48,990","€48,895","£43,450",All Wheel Drive,Towbar possible,1600.0,5
+101,Lotus,Eletre,109.0,202,4.5 sec,250 km/h,495 km,220 Wh/km,1040 km/h,"€96,990","€98,690","£90,805",All Wheel Drive,Towbar possible,2250.0,5
+104,Lexus,RZ 450e,64.0,218,5.6 sec,160 km/h,320 km,200 Wh/km,480 km/h,"€68,000","€67,495","£64,500",All Wheel Drive,Towbar possible,750.0,5
+106,Bmw,i5 M60 xDrive Sedan,81.2,254,3.8 sec,230 km/h,420 km,193 Wh/km,670 km/h,"€99,500","€108,427","£97,745",All Wheel Drive,Towbar possible,2000.0,5
+109,Subaru,Solterra AWD,64.0,179,6.9 sec,160 km/h,320 km,200 Wh/km,480 km/h,"€57,490","€56,395","£49,995",All Wheel Drive,Towbar possible,750.0,5
+114,Volvo,EX40 Single Motor ER,79.0,135,7.3 sec,180 km/h,400 km,198 Wh/km,600 km/h,"€55,490","€51,995","£47,705",Rear Wheel Drive,Towbar possible,1500.0,5
+115,Toyota,bZ4X AWD,64.0,181,6.9 sec,160 km/h,315 km,203 Wh/km,470 km/h,"€57,390","€52,995","£52,510",All Wheel Drive,Towbar possible,750.0,5
+116,Bmw,iX2 xDrive30,64.7,160,5.6 sec,180 km/h,380 km,170 Wh/km,510 km/h,"€56,500","€59,350","£57,445",All Wheel Drive,Towbar possible,1200.0,5
+117,Ford,Explorer Extended Range AWD,79.0,131,5.3 sec,180 km/h,430 km,184 Wh/km,690 km/h,"€53,500","€53,950","£53,975",All Wheel Drive,Towbar possible,1200.0,5
+118,Skoda,Enyaq Coupe 85,77.0,109,6.7 sec,180 km/h,480 km,160 Wh/km,720 km/h,"€51,150","€52,990","£46,440",Rear Wheel Drive,Towbar possible,1000.0,5
+119,Mg,ZS EV Standard Range,49.0,132,8.6 sec,175 km/h,265 km,185 Wh/km,250 km/h,"€33,990","€35,885","£30,495",Front Wheel Drive,Towbar possible,500.0,5
+120,Fisker,Ocean Extreme,106.5,132,3.9 sec,205 km/h,490 km,217 Wh/km,580 km/h,"€63,590","€63,590","£57,900",All Wheel Drive,Towbar possible,1820.0,5
+121,Volkswagen,ID.7 Tourer Pro,77.0,130,6.6 sec,180 km/h,460 km,167 Wh/km,710 km/h,"€54,795","€58,990","* £57,000",Rear Wheel Drive,Towbar possible,1000.0,5
+123,Polestar,4 Long Range Single Motor,94.0,133,7.4 sec,180 km/h,495 km,190 Wh/km,670 km/h,"€63,200","€64,800","£59,990",Rear Wheel Drive,Towbar possible,1500.0,5
+124,Polestar,4 Long Range Dual Motor,94.0,158,3.8 sec,200 km/h,465 km,202 Wh/km,630 km/h,"€71,200","€72,800","£66,990",All Wheel Drive,Towbar possible,2000.0,5
+125,Fisker,Ocean Ultra,106.5,115,4.2 sec,200 km/h,510 km,209 Wh/km,610 km/h,"€58,900","€58,990","£50,900",All Wheel Drive,Towbar possible,1820.0,5
+126,Tesla,Model X Plaid,95.0,271,2.7 sec,262 km/h,455 km,209 Wh/km,630 km/h,"€115,970","€115,993","* £120,000",All Wheel Drive,Towbar possible,2250.0,7
+127,Mg,MG4 Electric XPOWER,61.7,137,3.8 sec,200 km/h,320 km,193 Wh/km,560 km/h,"€46,990","€42,285","£36,495",All Wheel Drive,Towbar possible,500.0,5
+130,Kia,EV9 99.8 kWh RWD,96.0,159,9.4 sec,185 km/h,450 km,213 Wh/km,850 km/h,"€72,490","€67,995","£64,995",Rear Wheel Drive,Towbar possible,900.0,7
+132,Mercedes-benz,EQE 300,89.0,137,7.3 sec,210 km/h,525 km,170 Wh/km,660 km/h,"€67,187","€69,928","£68,810",Rear Wheel Drive,Towbar possible,750.0,5
+133,Polestar,2 Standard Range Single Motor,67.0,118,6.4 sec,205 km/h,405 km,165 Wh/km,480 km/h,"€46,275","€44,950","£44,950",Rear Wheel Drive,Towbar possible,1500.0,5
+135,Polestar,2 Long Range Dual Motor,79.0,125,4.5 sec,205 km/h,450 km,176 Wh/km,670 km/h,"€52,275","€55,200","£52,950",All Wheel Drive,Towbar possible,1500.0,5
+137,Hyundai,Kona Electric 48 kWh,48.4,138,8.8 sec,160 km/h,295 km,164 Wh/km,280 km/h,"€41,990","€39,995","£34,995",Front Wheel Drive,Towbar possible,300.0,5
+138,Smart,#3 Brabus,62.0,153,3.7 sec,180 km/h,335 km,185 Wh/km,520 km/h,"€50,990","€50,895","* £45,000",All Wheel Drive,Towbar possible,1600.0,5
+139,Porsche,Macan Turbo Electric,95.0,239,3.3 sec,260 km/h,480 km,198 Wh/km,960 km/h,"€114,600","€121,000","£95,000",All Wheel Drive,Towbar possible,2000.0,5
+145,Peugeot,e-5008 73 kWh,73.0,143,9.0 sec,170 km/h,370 km,197 Wh/km,430 km/h,"* €52,000","* €52,000","* £48,000",Front Wheel Drive,Towbar possible,1000.0,7
+146,Mercedes-benz,EQB 350 4MATIC,66.5,187,6.2 sec,160 km/h,345 km,193 Wh/km,500 km/h,"€58,197","€69,728","£56,810",All Wheel Drive,Towbar possible,1700.0,7
+148,Volkswagen,ID.5 Pro,77.0,118,6.7 sec,180 km/h,455 km,169 Wh/km,680 km/h,"€48,970","€53,990","£50,940",Rear Wheel Drive,Towbar possible,1000.0,5
+149,Mercedes-benz,EQA 250+,70.5,129,8.6 sec,160 km/h,420 km,168 Wh/km,500 km/h,"€52,205","€52,546","£49,750",Front Wheel Drive,Towbar possible,1500.0,5
+150,Ford,Mustang Mach-E ER AWD,91.0,156,5.8 sec,180 km/h,445 km,204 Wh/km,390 km/h,"€65,900","€66,940","£65,405",All Wheel Drive,Towbar possible,1500.0,5
+151,Audi,Q8 e-tron Sportback 55 quattro,106.0,168,5.6 sec,200 km/h,525 km,202 Wh/km,660 km/h,"€87,550","€85,385","£80,300",All Wheel Drive,Towbar possible,1800.0,5
+153,Renault,5 E-Tech 40kWh 95hp,40.0,97,10.0 sec,140 km/h,260 km,154 Wh/km,-,"* €25,000","* €25,000","* £22,000",Front Wheel Drive,Towbar possible,500.0,5
+157,Skoda,Enyaq 60,58.0,133,8.7 sec,160 km/h,335 km,173 Wh/km,450 km/h,"€44,200","€44,990","£38,970",Rear Wheel Drive,Towbar possible,1000.0,5
+160,Volkswagen,ID.3 Pro S - 4 Seats,77.0,106,7.9 sec,160 km/h,455 km,169 Wh/km,680 km/h,"€47,595","€47,990","£42,870",Rear Wheel Drive,Towbar possible,0.0,4
+163,Volkswagen,ID. Buzz GTX,79.0,229,6.5 sec,160 km/h,335 km,236 Wh/km,520 km/h,"* €75,000","* €75,000","* £70,000",All Wheel Drive,Towbar possible,1800.0,5
+167,Bmw,iX M60,105.2,286,3.8 sec,250 km/h,485 km,217 Wh/km,650 km/h,"€136,100","€138,383","£122,775",All Wheel Drive,Towbar possible,2500.0,5
+170,Bmw,iX2 eDrive20,64.7,134,8.6 sec,170 km/h,395 km,164 Wh/km,530 km/h,"€49,400","€49,976","£51,615",Front Wheel Drive,Towbar possible,750.0,5
+176,Jaguar,I-Pace EV400,84.7,235,4.8 sec,200 km/h,380 km,223 Wh/km,360 km/h,"€92,400","€95,450","£69,995",All Wheel Drive,Towbar possible,750.0,5
+177,Audi,Q8 e-tron 50 quattro,89.0,175,6.0 sec,200 km/h,425 km,209 Wh/km,660 km/h,"€74,400","€71,385","£67,800",All Wheel Drive,Towbar possible,1800.0,5
+178,Volkswagen,ID.4 GTX,77.0,140,5.4 sec,180 km/h,420 km,183 Wh/km,630 km/h,"€53,255","€60,990","£53,865",All Wheel Drive,Towbar possible,1200.0,5
+181,Nissan,Ariya 63kWh,63.0,137,7.5 sec,160 km/h,335 km,188 Wh/km,450 km/h,"€47,490","€44,990","£39,645",Front Wheel Drive,Towbar possible,750.0,5
+182,Volvo,EC40 Single Motor ER,79.0,137,7.3 sec,180 km/h,420 km,188 Wh/km,630 km/h,"€57,190","€53,495","£54,305",Rear Wheel Drive,Towbar possible,1500.0,5
+185,Audi,Q4 e-tron 55 quattro,77.0,160,5.4 sec,180 km/h,395 km,195 Wh/km,590 km/h,"€59,000","€64,615","£57,125",All Wheel Drive,Towbar possible,1200.0,5
+192,Maserati,Grecale Folgore,95.0,313,4.1 sec,220 km/h,400 km,238 Wh/km,440 km/h,"€124,301","€124,600","£109,905",All Wheel Drive,Towbar possible,1800.0,5
+193,Polestar,3 Long Range Dual motor,107.0,177,5.0 sec,210 km/h,490 km,218 Wh/km,640 km/h,"€85,590","€86,950","£75,900",All Wheel Drive,Towbar possible,2200.0,5
+194,Lotus,Eletre R,109.0,326,2.9 sec,260 km/h,455 km,240 Wh/km,950 km/h,"€151,990","€154,090","£121,305",All Wheel Drive,Towbar possible,2250.0,5
+197,Volvo,EX40 Single Motor,67.0,144,7.3 sec,180 km/h,345 km,194 Wh/km,530 km/h,"€49,990","€45,995","£45,955",Rear Wheel Drive,Towbar possible,1500.0,5
+199,Skoda,Enyaq Coupe RS,77.0,139,5.5 sec,180 km/h,455 km,169 Wh/km,680 km/h,"€63,300","€63,690","£54,820",All Wheel Drive,Towbar possible,1200.0,5
+200,Ford,Mustang Mach-E SR RWD,72.6,141,7.3 sec,180 km/h,380 km,191 Wh/km,460 km/h,"€55,800","€46,300","£50,830",Rear Wheel Drive,Towbar possible,750.0,5
+201,Audi,Q4 Sportback e-tron 45,77.0,132,6.7 sec,180 km/h,435 km,177 Wh/km,650 km/h,"€54,950","€56,915","£52,245",Rear Wheel Drive,Towbar possible,1000.0,5
+205,Audi,SQ6 e-tron,94.9,225,4.3 sec,230 km/h,445 km,213 Wh/km,890 km/h,"€93,800","* €100,000","£92,950",All Wheel Drive,Towbar possible,2400.0,5
+207,Volvo,EX90 Twin Motor,107.0,209,5.9 sec,180 km/h,465 km,230 Wh/km,610 km/h,"€91,700","€88,995","£96,255",All Wheel Drive,Towbar possible,2200.0,7
+210,Audi,Q4 e-tron 45 quattro,77.0,145,6.6 sec,180 km/h,395 km,195 Wh/km,590 km/h,"€54,950","€56,865","£52,175",All Wheel Drive,Towbar possible,1200.0,5
+212,Bmw,i5 eDrive40 Touring,81.2,170,6.1 sec,193 km/h,455 km,178 Wh/km,730 km/h,"€72,200","€79,622","£69,945",Rear Wheel Drive,Towbar possible,1500.0,5
+218,Smart,#3 Premium,62.0,130,5.8 sec,180 km/h,355 km,175 Wh/km,550 km/h,"€46,490","€46,055","* £40,000",Rear Wheel Drive,Towbar possible,1600.0,5
+223,Opel,Astra Sports Tourer Electric,50.8,141,9.3 sec,170 km/h,310 km,164 Wh/km,500 km/h,"€43,490","€41,499","£39,995",Front Wheel Drive,Towbar possible,0.0,5
+226,Renault,5 E-Tech 40kWh 120hp,40.0,107,9.0 sec,140 km/h,260 km,154 Wh/km,340 km/h,"* €28,000","* €28,000","* £24,000",Front Wheel Drive,Towbar possible,500.0,5
+227,Ford,Mustang Mach-E GT,91.0,187,3.7 sec,200 km/h,425 km,214 Wh/km,380 km/h,"€77,300","€75,200","£74,540",All Wheel Drive,Towbar possible,750.0,5
+231,Mercedes-benz,EQS SUV Maybach 680,118.0,440,4.4 sec,210 km/h,490 km,241 Wh/km,620 km/h,"€200,634","€216,780","* £200,000",All Wheel Drive,Towbar possible,1800.0,4
+234,Audi,SQ8 e-tron,106.0,225,4.5 sec,210 km/h,455 km,233 Wh/km,570 km/h,"€95,800","€99,135","£97,500",All Wheel Drive,Towbar possible,1800.0,5
+235,Ford,Explorer Standard Range RWD,52.0,155,9.0 sec,160 km/h,280 km,186 Wh/km,350 km/h,"€42,500","€41,450","£39,875",Rear Wheel Drive,Towbar possible,1000.0,5
+239,Mercedes-benz,EQS SUV 580 4MATIC,118.0,303,4.7 sec,210 km/h,530 km,223 Wh/km,670 km/h,"€147,923","€173,825","£139,470",All Wheel Drive,Towbar possible,1800.0,7
+241,Volvo,EC40 Single Motor,67.0,152,7.3 sec,180 km/h,360 km,186 Wh/km,560 km/h,"€52,690","€50,495","£52,555",Rear Wheel Drive,Towbar possible,1500.0,5
+245,Mini,Countryman SE ALL4,64.7,138,5.6 sec,180 km/h,370 km,175 Wh/km,500 km/h,"€49,500","€49,490","£47,180",All Wheel Drive,Towbar possible,1200.0,5
+247,Volvo,EX90 Twin Motor Performance,107.0,230,4.9 sec,180 km/h,450 km,238 Wh/km,590 km/h,"€96,800","€98,495","£100,555",All Wheel Drive,Towbar possible,2200.0,7
+250,Polestar,2 Long Range Performance,79.0,139,4.2 sec,205 km/h,450 km,176 Wh/km,670 km/h,"€58,775","€61,700","£57,950",All Wheel Drive,Towbar possible,1500.0,5
+253,Nissan,Ariya e-4ORCE 87kWh - 225 kW,87.0,144,5.7 sec,200 km/h,405 km,215 Wh/km,480 km/h,"€61,990","€54,990","£50,845",All Wheel Drive,Towbar possible,1500.0,5
+264,Fisker,Ocean Sport,71.0,124,7.4 sec,160 km/h,350 km,203 Wh/km,470 km/h,"€43,900","€43,990","£36,900",Front Wheel Drive,Towbar possible,1090.0,5
+265,Audi,Q4 Sportback e-tron 55 quattro,77.0,157,5.4 sec,180 km/h,415 km,186 Wh/km,620 km/h,"€61,000","€66,665","£58,625",All Wheel Drive,Towbar possible,1200.0,5
+266,Mercedes-benz,EQS SUV 450 4MATIC,118.0,247,6.1 sec,210 km/h,530 km,223 Wh/km,670 km/h,"€114,609","€129,660","£129,470",All Wheel Drive,Towbar possible,1800.0,7
+273,Mercedes-benz,EQE 350,89.0,157,6.4 sec,210 km/h,515 km,173 Wh/km,650 km/h,"€70,995","€83,238","£77,345",Rear Wheel Drive,Towbar possible,750.0,5
+274,Volkswagen,ID.5 GTX,77.0,142,5.5 sec,180 km/h,430 km,179 Wh/km,640 km/h,"€56,455","€62,990","£55,365",All Wheel Drive,Towbar possible,1200.0,5
+277,Lotus,Eletre S,109.0,255,4.5 sec,250 km/h,480 km,227 Wh/km,1000 km/h,"€121,990","€124,090","£105,805",All Wheel Drive,Towbar possible,2250.0,5
+279,Peugeot,e-3008 73 kWh Dual Motor,73.0,136,6.4 sec,180 km/h,380 km,192 Wh/km,440 km/h,"* €50,000","* €50,000","* £48,000",All Wheel Drive,Towbar possible,1350.0,5
+286,Citroen,e-Berlingo XL 50 kWh,50.0,171,11.7 sec,132 km/h,230 km,217 Wh/km,340 km/h,"€37,940","€43,178","£31,890",Front Wheel Drive,Towbar possible,750.0,7
+288,Mercedes-benz,EQE AMG 53 4MATIC+,90.6,275,3.5 sec,220 km/h,450 km,201 Wh/km,670 km/h,"€110,706","€128,613","£114,750",All Wheel Drive,Towbar possible,750.0,5
+289,Bmw,i5 M60 xDrive Touring,81.2,263,3.9 sec,230 km/h,415 km,196 Wh/km,670 km/h,"€101,500","€110,477","£99,995",All Wheel Drive,Towbar possible,2000.0,5
+290,Mercedes-benz,EQA 350 4MATIC,66.5,178,6.0 sec,160 km/h,350 km,190 Wh/km,500 km/h,"€56,424","€67,308","£54,510",All Wheel Drive,Towbar possible,1800.0,5
+292,Audi,Q4 Sportback e-tron 45 quattro,77.0,143,6.6 sec,180 km/h,415 km,186 Wh/km,620 km/h,"€56,950","€58,915","£53,675",All Wheel Drive,Towbar possible,1200.0,5
+293,Volkswagen,ID. Buzz LWB GTX,86.0,225,6.5 sec,160 km/h,355 km,242 Wh/km,570 km/h,"* €78,000","* €78,000","* £73,000",All Wheel Drive,Towbar possible,1600.0,7
+294,Smart,#3 Pro+,62.0,122,5.8 sec,180 km/h,355 km,175 Wh/km,550 km/h,"€43,490","€43,395","* £37,000",Rear Wheel Drive,Towbar possible,1600.0,5
+297,Polestar,3 Long Range Performance,107.0,198,4.7 sec,210 km/h,470 km,228 Wh/km,610 km/h,"€92,190","€93,550","£81,500",All Wheel Drive,Towbar possible,2200.0,5
+299,Citroen,e-Berlingo M 50 kWh,50.0,162,11.7 sec,132 km/h,235 km,213 Wh/km,350 km/h,"€36,940","€41,358","£30,990",Front Wheel Drive,Towbar possible,750.0,5
+304,Smart,#1 Premium,62.0,134,6.7 sec,180 km/h,335 km,185 Wh/km,520 km/h,"€44,990","€44,895","£38,950",Rear Wheel Drive,Towbar possible,1600.0,5
+310,Audi,SQ8 e-tron Sportback,106.0,218,4.5 sec,210 km/h,480 km,221 Wh/km,610 km/h,"€98,050","€101,535","£100,000",All Wheel Drive,Towbar possible,1800.0,5
+314,Audi,Q8 e-tron Sportback 50 quattro,89.0,173,6.0 sec,200 km/h,445 km,200 Wh/km,690 km/h,"€76,650","€73,785","£70,300",All Wheel Drive,Towbar possible,1800.0,5
+351,Kgm,Torres EVX,72.0,130,8.1 sec,175 km/h,350 km,206 Wh/km,390 km/h,"€43,990","€41,250","£44,495",Front Wheel Drive,Towbar possible,1500.0,5
